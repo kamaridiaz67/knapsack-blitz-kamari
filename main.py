@@ -145,3 +145,4 @@ def solve() -> None:
 
 if __name__ == "__main__":
     solve()
+# Revision 2: solver stays exact, stdlib only, adaptive DP / meet-in-the-middle / branch-and-bound.
